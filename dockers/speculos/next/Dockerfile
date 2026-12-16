@@ -2,7 +2,7 @@ ARG APP_REPO=https://github.com/SmartPacts/app-kadena.git
 ARG APP_VERSION=v2.0.0
 ARG DEVICE=nanosp
 
-FROM ghcr.io/ledgerhq/ledger-app-builder/ledger-app-builder:5.5.2@sha256:218de5dd0a956b9eac89fc6c84e35f6b307e23895a6fa5346e6e13e208171973 AS builder
+FROM ghcr.io/ledgerhq/ledger-app-builder/ledger-app-builder:5.9.5@sha256:dcc0e67ce4e13cbe5cc35681ab9e90278aa6079435da4278c20b460778ddd835 AS builder
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
